@@ -50,9 +50,6 @@ prd-dialogue-writer          project-lifecycle
 ├── README.md
 ├── README.en.md
 ├── LICENSE
-├── downloads/
-│   ├── project-lifecycle-v1.0.0.zip
-│   └── checksums.txt
 └── references/
     ├── git-audit-checklist.md          ← Git 状态审计模板
     ├── security-audit-checklist.md     ← 安全审计模板
@@ -76,13 +73,6 @@ Copy-Item -Recurse -Force .\project-lifecycle $env:USERPROFILE\.codex\skills\
 然后重启 Codex 或开启一个新会话。
 
 如果是其他 agent 系统，把仓库放到对应的 skills 目录，并按该系统的约定加载 `SKILL.md`。
-
-## 下载版本
-
-当前版本：
-
-- [project-lifecycle-v1.0.0.zip](./downloads/project-lifecycle-v1.0.0.zip)
-- [SHA256 校验文件](./downloads/checksums.txt)
 
 ## 使用示例
 

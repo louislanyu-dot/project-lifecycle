@@ -50,9 +50,6 @@ The two skills can be chained: once prd-dialogue-writer produces a confirmed PRD
 ├── README.md
 ├── README.en.md
 ├── LICENSE
-├── downloads/
-│   ├── project-lifecycle-v1.0.0.zip
-│   └── checksums.txt
 └── references/
     ├── git-audit-checklist.md          ← Git state audit template
     ├── security-audit-checklist.md     ← Security audit template
@@ -74,13 +71,6 @@ Copy-Item -Recurse -Force .\project-lifecycle $env:USERPROFILE\.codex\skills\
 Then restart Codex or open a new session.
 
 For other agent systems, place the repository in the corresponding skills directory and load `SKILL.md` according to that system's conventions.
-
-## Downloads
-
-Current version:
-
-- [project-lifecycle-v1.0.0.zip](./downloads/project-lifecycle-v1.0.0.zip)
-- [SHA256 checksums](./downloads/checksums.txt)
 
 ## Usage Examples
 
