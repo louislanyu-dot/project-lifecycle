@@ -60,7 +60,11 @@ prd-dialogue-writer          project-lifecycle
 
 ## 安装
 
-把这个目录复制到你的 agent skill 目录中。
+推荐从 GitHub Release 下载版本包：
+
+- [project-lifecycle v1.0.0](https://github.com/louislanyu-dot/project-lifecycle/releases/tag/v1.0.0)
+
+也可以直接复制源码目录到你的 agent skill 目录中。
 
 如果是 Claude Code，把仓库放到 skills 目录并按 Claude Code 的约定加载 `SKILL.md`。
 

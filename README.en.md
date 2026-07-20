@@ -60,7 +60,11 @@ The two skills can be chained: once prd-dialogue-writer produces a confirmed PRD
 
 ## Install
 
-Copy this directory into the skill folder used by your agent framework.
+Recommended: download the packaged version from GitHub Releases:
+
+- [project-lifecycle v1.0.0](https://github.com/louislanyu-dot/project-lifecycle/releases/tag/v1.0.0)
+
+You can also copy the source directory into the skill folder used by your agent framework.
 
 For Codex, a typical install path is:
 
